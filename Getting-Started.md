@@ -1,0 +1,3 @@
+Welcome to the 2021-2022 Sailbot ROS repository. This Wiki contains additional information to help you get started with the current iteration of WPI's Sailbot. Generic repository information can be found in the README files located throughout this repository.
+
+If you have any questions or comments about the contents of this repository please do not hesitate to reach out to us at gr-sailbot2122@wpi.edu.
