@@ -16,7 +16,12 @@ Once you see both bridges you should be able to ssh in.
 5. Then double click and change back to 192.168.17.20
 6. Hit apply. This may fail. (If it does, carry on)
 7. Hit apply again a second time. This should work.
-8. Lastly make sure the ethernet in your network connections is a static IPv4 which is `192.168.17.20`
+8. Make sure the ethernet in your network connections is a static IPv4 which is `192.168.17.20`
+
+_On Windows 10/11, you can manually set your Ethernet IPv4 address using Settings app or command line:_
+    _Settings_: Open Settings > Network & internet > Ethernet, change IP assignment from Automatic to Manual
+![](https://i.imgur.com/tUFKlou.png)
+    
 9. Now if you run `ipconfig` you should see the ethernet as `192.168.17.20` and should be able to ping `192.168.17.17`
 
 Now you should be able to shh with putty at sailbot@192.168.17.17
